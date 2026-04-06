@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF3F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Pink Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFDE7"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="40dp"
+            android:paddingBottom="24dp">
+
+            <!-- ✏️ CHANGE: Tutorial name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Natural Everyday Look"
+                android:textColor="#F48FB1"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- ✏️ CHANGE: Current step / total steps -->
+            <TextView
+                android:id="@+id/tvStepCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 1 of 6"
+                android:textColor="#F48FB1"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp" />
+
+            <!-- Progress bar -->
+            <FrameLayout
+                android:id="@+id/xpBarBg"
+            android:layout_width="280dp"
+            android:layout_height="6dp"
+            android:background="#9C1445"
+            android:layout_marginTop="12dp">
+
+            <View
+                android:id="@+id/progressFill"
+                android:layout_width="46dp"
+                android:layout_height="6dp"
+                android:background="#FFD6E7" />
+
+        </FrameLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Step card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Step number badge -->
+                    <TextView
+                        android:id="@+id/tvStepBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="#FCE4EC"
+                        android:paddingLeft="12dp"
+                        android:paddingRight="12dp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        android:text="Step 1"
+                        android:textColor="#C2185B"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <ImageView
+                        android:id="@+id/ivStepImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:scaleType="centerCrop"
+                        android:layout_marginBottom="14dp"
+                        android:background="#FCE4EC"
+                        android:visibility="gone" />
+
+                    <!-- Step title -->
+                    <TextView
+                        android:id="@+id/tvStepTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Prep Your Skin"
+                        android:textColor="#C2185B"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <!-- Step instruction -->
+                    <TextView
+                        android:id="@+id/tvStepInstruction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Start with a clean, moisturized face. Apply a light layer of moisturizer and let it absorb for 1-2 minutes before moving on to makeup."
+                        android:textColor="#555555"
+                        android:textSize="14sp"
+                        android:lineSpacingMultiplier="1.6" />
+
+                    <!-- PRO TIP CARD -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cvProTip"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:visibility="gone"
+                        app:cardBackgroundColor="#FFF9C4"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="0dp"
+                        app:strokeColor="#FBC02D"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:padding="12dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="💡 "
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/tvProTip"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Pro Tip goes here."
+                                android:textColor="#F57F17"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Navigation buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPrev"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginRight="8dp"
+                    android:text="← Prev"
+                    android:textAllCaps="false"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    app:backgroundTint="#F48FB1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNext"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="8dp"
+                    android:text="Next →"
+                    android:textAllCaps="false"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    app:backgroundTint="#fa508a" />
+
+            </LinearLayout>
+
+            <!-- Save Progress Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveProgress"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:text="💾 Save Progress"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                app:cornerRadius="24dp"
+                app:strokeColor="#F48FB1"
+                android:textColor="#C2185B" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

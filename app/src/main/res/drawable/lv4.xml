@@ -1,0 +1,33 @@
+<!-- badge_expert.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Elegant Diamond -->
+    <path
+        android:fillColor="#91d5d9"
+    android:pathData="M12,2L20,8L12,20L4,8L12,2Z"
+    android:strokeColor="#B8860B"
+    android:strokeWidth="0.5"/>
+    <!-- Wings Design -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,9L9,8L8,11L7,9Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,9L15,8L16,11L17,9Z"/>
+    <!-- Center Crest -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,12L14,12L12,15L10,12Z"/>
+    <!-- Decorative Dots -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,14L10,15L8,16L9,14Z"
+        android:fillAlpha="0.6"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,14L16,15L14,16L15,14Z"
+        android:fillAlpha="0.6"/>
+</vector>

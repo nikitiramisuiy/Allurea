@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <!-- Icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="𓏲ּ𝄢"
+        android:textSize="40sp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back !"
+        android:textColor="#F48FB1"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Dynamic message updated by Kotlin -->
+    <TextView
+        android:id="@+id/tvContinueMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Want to continue where you stopped?"
+        android:textColor="#555555"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Yes, Continue button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnYesContinue"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:text="Yes, Continue!"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        app:cornerRadius="24dp"
+        app:backgroundTint="#F48FB1"/>
+
+    <!-- Start Over button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStartOver"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Start Over"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:cornerRadius="24dp"
+        app:strokeColor="#F48FB1"
+        android:textColor="#F48FB1"/>
+</LinearLayout>

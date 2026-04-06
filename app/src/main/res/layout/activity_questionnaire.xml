@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF5F8">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F48FB1"
+        android:paddingStart="24dp"
+        android:paddingTop="20dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="𓏲ּ𝄢 Beauty Quiz"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.04"
+                android:fontFamily="sans-serif-medium" />
+
+            <ImageButton
+                android:id="@+id/btnExit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="#FFFFFF"
+                android:contentDescription="Exit Questionnaire" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Tell us about yourself"
+            android:textColor="#FFE4EE"
+            android:textSize="13sp" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="14dp"
+            android:progress="20"
+            app:indicatorColor="#FCF7CA"
+            app:trackColor="#F8BBD0"
+            app:trackCornerRadius="3dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="6dp"
+            android:text="Step 1 of 5"
+            android:textColor="#FCF7CA"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="18dp"
+        android:paddingTop="20dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Question 1 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/question1Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#F48FB1" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvQ1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Makeup Experience Level"
+                                android:textColor="#C2185B"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="How would you rate yourself?"
+                                android:textColor="#BDBDBD"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <RadioGroup
+                            android:id="@+id/experienceGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/expBeginner"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Beginner"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/expIntermediate"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Intermediate"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/expAdvanced"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Advanced"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+
+                        </RadioGroup>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Question 2 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/question2Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#FCB8D0" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvQ2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Skin Type"
+                                android:textColor="#C2185B"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="How does your skin usually feel?"
+                                android:textColor="#BDBDBD"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <RadioGroup
+                            android:id="@+id/skinTypeGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/skinDry"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Dry"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/skinOily"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Oily"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/skinCombination"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Combination"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/skinNormal"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Normal"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/skinSensitive"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:paddingStart="16dp"
+                                android:text="Sensitive"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Question 3 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/question3Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#F48FB1" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvQ3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Face Shape"
+                                android:textColor="#C2185B"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="What best describes your face?"
+                                android:textColor="#BDBDBD"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <RadioGroup
+                            android:id="@+id/faceShapeGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/faceRound"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Round"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/faceOval"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Oval"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/faceSquare"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Square"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/faceHeart"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Heart"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/faceLong"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:paddingStart="16dp"
+                                android:text="Long"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Question 4 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/question4Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#FCB8D0" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvQ4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Skin Tone"
+                                android:textColor="#C2185B"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Select your closest match"
+                                android:textColor="#BDBDBD"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <RadioGroup
+                            android:id="@+id/skinToneGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/toneFair"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Fair"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/toneLight"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Light"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/toneMedium"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Medium"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/toneTan"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Tan"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/toneDeep"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Deep"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/toneDark"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:paddingStart="16dp"
+                                android:text="Dark"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Question 5 -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/question5Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#F48FB1" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvQ5"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Undertone"
+                                android:textColor="#C2185B"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="What is your skin undertone?"
+                                android:textColor="#BDBDBD"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <RadioGroup
+                            android:id="@+id/undertoneGroup"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <RadioButton
+                                android:id="@+id/undertoneCool"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Cool"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/undertoneWarm"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:layout_marginBottom="8dp"
+                                android:paddingStart="16dp"
+                                android:text="Warm"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+
+                            <RadioButton
+                                android:id="@+id/undertoneNeutral"
+                                android:layout_width="match_parent"
+                                android:layout_height="48dp"
+                                android:paddingStart="16dp"
+                                android:text="Neutral"
+                                android:textColor="#555555"
+                                android:textSize="14sp"
+                                android:gravity="center_vertical"
+                                android:buttonTint="#F48FB1" />
+                        </RadioGroup>
+
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <View
+                android:id="@+id/question6Card"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#FFF0F4" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrevious"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="Previous"
+                android:textColor="#F48FB1"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:cornerRadius="26dp"
+                app:strokeColor="#F48FB1"
+                app:strokeWidth="2dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNext"
+                style="@style/Widget.MaterialComponents.Button"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Next"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                app:backgroundTint="#F48FB1"
+                app:cornerRadius="26dp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

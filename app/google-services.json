@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59136838989",
+    "project_id": "allurea-60184",
+    "storage_bucket": "allurea-60184.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59136838989:android:7d1e4c62244286d5677b04",
+        "android_client_info": {
+          "package_name": "com.example.allurea"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEYDTRyh2rAIwPqILm9j8qf93DQKiTIuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+
+    <!-- Icon -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💾"
+        android:textSize="40sp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Progress Saved!"
+        android:textColor="#F48FB1"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Dynamic message updated by Kotlin -->
+    <TextView
+        android:id="@+id/tvSaveMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You can come back and continue anytime!"
+        android:textColor="#555555"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:lineSpacingMultiplier="1.5"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Continue button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:text="Continue Tutorial"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        app:cornerRadius="24dp"
+        app:backgroundTint="#F48FB1"/>
+
+    <!-- Exit to home button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnExitToHome"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Exit to Home"
+        android:textAllCaps="false"
+        android:textSize="14sp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:cornerRadius="24dp"
+        app:strokeColor="#F48FB1"
+        android:textColor="#F48FB1"/>
+</LinearLayout>

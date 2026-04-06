@@ -1,0 +1,19 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme colors here -->
+        <item name="colorPrimary">#F48FB1</item>
+        <item name="colorPrimaryDark">#F48FB1</item>
+        <item name="colorAccent">#F48FB1</item>
+
+        <!-- Background color -->
+        <item name="android:windowBackground">#FCE6E8</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">#333333</item>
+        <item name="android:textColorSecondary">#666666</item>
+
+        <!-- Button style -->
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+    </style>
+</resources>

@@ -1,0 +1,25 @@
+<!-- badge_advanced.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Elegant Shield Shape -->
+    <path
+        android:fillColor="#91d5d9"
+    android:pathData="M12,2L20,7V14C20,17 12,22 12,22C12,22 4,17 4,14V7L12,2Z"
+    android:strokeColor="#B8860B"
+    android:strokeWidth="0.5"/>
+    <!-- Compass Design -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,7L14,11L12,15L10,11L12,7Z"/>
+    <!-- North Pointer -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,7L13,9L11,9L12,7Z"/>
+    <!-- Circle Center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,11L13,12L12,13L11,12L12,11Z"/>
+</vector>

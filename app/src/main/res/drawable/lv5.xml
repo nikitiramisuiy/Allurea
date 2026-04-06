@@ -1,0 +1,28 @@
+<!-- badge_master.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Elegant Star Shape -->
+    <path
+        android:fillColor="#91d5d9"
+    android:pathData="M12,2L15,8H22L17,12L19,19L12,15L5,19L7,12L2,8H9L12,2Z"
+    android:strokeColor="#B8860B"
+    android:strokeWidth="0.5"/>
+    <!-- Fleur-de-lis Design -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,7L13,10L12,13L11,10L12,7Z"/>
+    <!-- Side Petals -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,10L10,11L9,13L8,11L9,10Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,10L16,11L15,13L14,11L15,10Z"/>
+    <!-- Base Band -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,14L14,14L13,16H11L10,14Z"/>
+</vector>

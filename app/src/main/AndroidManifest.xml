@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.allurea">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-feature android:name="android.hardware.camera"
+        android:required="true" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Allurea"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".MainActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ProfileActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AboutActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TutorialListActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TutorialsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".RegisterActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".QuestionnaireActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TutorialStepsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".SelectTutorialActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AssessmentActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ar.ARCameraActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".DashboardActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".LearningPathActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TutorialListByLevelActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".HelpActivity" android:exported="false" android:screenOrientation="portrait" />
+        
+        <!-- Admin Activities -->
+        <activity android:name=".AdminDashboardActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AdminManageTutorialsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AdminManageQuestionnaireActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AdminViewFeedbackActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".AdminManageUsersActivity" android:exported="false" android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>
